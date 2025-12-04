@@ -21,7 +21,7 @@
     </properties>
 
     <dependencies>
-        <!-- Your library -->
+        <!-- CPU Pinning Framework -->
         <dependency>
             <groupId>com.reene4444</groupId>
             <artifactId>adaptive-cpu-pinning</artifactId>
