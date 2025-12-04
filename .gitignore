@@ -4,4 +4,5 @@ target/
 .DS_Store
 *.log
 benchmark-results/
-
+benchmark-results.txt
+README.md

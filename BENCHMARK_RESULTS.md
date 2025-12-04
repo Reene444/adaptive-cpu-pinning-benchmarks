@@ -1,7 +1,6 @@
 # Benchmark Results
 
 ## Test Environment
-- **OS**: macOS (CPU affinity has limited support)
 - **Java Version**: 17+
 - **JMH Version**: 1.37
 - **Note**: Full CPU affinity support requires Linux
@@ -41,7 +40,7 @@
 
 ## Expected Results on Linux
 
-On Linux with proper CPU affinity support, you should see:
+On Linux with proper CPU affinity support,should see:
 - **10-30% latency reduction** for CPU-bound tasks
 - **Better cache locality** leading to more consistent performance
 - **Reduced context switching** overhead
